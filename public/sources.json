@@ -27,9 +27,9 @@
       "api": "https://jinyingzy.com/api.php/provide/vod"
     },
     {
-      "id": "lzi",
-      "name": "量子资源",
-      "api": "https://cj.lziapi.com/api.php/provide/vod"
+      "id": "ruyi",
+      "name": "如意资源",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod"
     }
   ]
 }
