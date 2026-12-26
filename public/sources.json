@@ -7,6 +7,11 @@
       "api": "https://www.mdzyapi.com/api.php/provide/vod"
     },
     {
+      "id": "zuida",
+      "name": "最大资源",
+      "api": "https://api.zuidapi.com/api.php/provide/vod"
+    },
+    {
       "id": "hongniu",
       "name": "红牛资源",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod"
@@ -25,11 +30,6 @@
       "id": "jinying",
       "name": "金鹰资源",
       "api": "https://jinyingzy.com/api.php/provide/vod"
-    },
-    {
-      "id": "ruyi",
-      "name": "如意资源",
-      "api": "https://cj.rycjapi.com/api.php/provide/vod"
     }
   ]
 }
